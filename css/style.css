@@ -1,0 +1,64 @@
+/* Define estilos globais para o corpo da página */
+body {
+    font-family: Arial, sans-serif; /* Define a fonte */
+    background-color: #aae70f; /* Cor de fundo */
+    margin: 0;
+    padding: 0;
+    display: flex; /* Usa Flexbox para centralizar o conteúdo */
+    flex-direction: column; /* Alinha os itens em coluna */
+    align-items: center; /* Centraliza horizontalmente */
+    justify-content: center; /* Centraliza verticalmente */
+    height: 100vh; /* Ocupa a altura total da janela de visualização */
+}
+
+/* Estilos para o contêiner principal */
+#main-container {
+    background-color: rgb(237, 134, 9);
+    padding: 20px;
+    border-radius: 8px; /* Borda arredondada */
+    box-shadow: 0 40px 30px rgba(228, 2, 2, 0.1); /* Sombra para dar profundidade */
+    width: 90%;
+    max-width: 800px;
+    text-align: center;
+}
+
+/* Estilos para o contêiner dos controles */
+.controls {
+    margin-bottom: 20px;
+}
+
+/* Estilos para os elementos dentro dos controles */
+.controls label,
+.controls input,
+.controls button {
+    font-size: 16px;
+    padding: 8px;
+    margin: 5px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+/* Estilos específicos para o botão */
+.controls button {
+    background-color: #007bff; /* Cor de fundo azul */
+    color: white; /* Cor do texto branca */
+    cursor: pointer; /* Muda o cursor do mouse para indicar que é clicável */
+    border: none;
+}
+
+/* Contêiner da animação */
+#animation-container {
+    border: 2px solid #333;
+    height: 150px;
+    position: relative; /* Define a posição relativa para que o filho (carrinho) possa ser posicionado de forma absoluta */
+    overflow: hidden; /* Esconde qualquer elemento que saia dos limites do contêiner */
+}
+
+/* A imagem do carrinho que será animada */
+#car-gif {
+    position: absolute; /* Permite posicionar o elemento usando 'top', 'left', etc. */
+    left: 0; /* Começa a animação no lado esquerdo */
+    top: 50%; /* Posiciona a 50% do topo */
+    transform: translateY(-50%); /* Ajusta verticalmente para centralizar o carrinho */
+    width: 150px; /* Define a largura do GIF */
+}
